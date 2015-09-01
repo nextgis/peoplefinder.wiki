@@ -11,3 +11,16 @@ Send an SMS
 Turn tracking on
 
 - More circles should start to appear periodically
+
+**Clear results.**
+> Click to link "Clear Resalts" in web GUI
+
+- The IMSI list should be clean  
+- The IMSI older sms should be removed  
+
+**Check Reply Message.**
+> Connect to GSM net
+> Send sms to unregistered number (ask admin)
+
+- You will receive an SMS with the response from the People Finder system like this:  
+_'Your SMSs are being sent to a mobile search and rescue team. Reply to this message to communicate.'_
