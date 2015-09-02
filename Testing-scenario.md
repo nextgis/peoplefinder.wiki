@@ -23,4 +23,10 @@ Turn tracking on
 > Send sms to unregistered number (ask admin)
 
 - You will receive an SMS with the response from the People Finder system like this:  
-_'Your SMSs are being sent to a mobile search and rescue team. Reply to this message to communicate.'_
+_'Your SMSs are being sent to a mobile search and rescue team. Reply to this message to communicate.'_  
+
+**Check deploy.**  
+> Create user "cloud"  
+> Download [deploy script](https://github.com/nextgis/peoplefinder/blob/master/web/deploy/ubuntu_14_04_install_deps.sh)  
+
+- All previous tests must passed  
