@@ -18,3 +18,7 @@ You can lose important data!
 Then do:
 > export PYTHONPATH=/home/cloud/peoplefinder  
 > /home/cloud/env/bin/initialize_peoplefinder_db /etc/peoplefinder/config.ini  
+
+### Restart
+> sudo supervisorctl restart comms_interface  
+> sudo supervisorctl restart peoplefinder  
